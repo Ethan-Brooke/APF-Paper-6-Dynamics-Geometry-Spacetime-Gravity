@@ -1,0 +1,15 @@
+{
+  "schema": "apf.publication_status.v1",
+  "updated": "2026-12-06",
+  "published_paper": {
+    "paper": 6,
+    "title": "APF Paper 6 \u2014 Dynamics and Geometry as Optimal Admissible Reallocation",
+    "version": "3.20",
+    "version_doi": "10.5281/zenodo.22819567",
+    "url": "https://admissibilityphysics.com/papers/paper-6/"
+  },
+  "public_catalog": "https://admissibilityphysics.com/corpus.json",
+  "bundled_source_commit": "f98a03e1968f7e40bf2438dcf7d8ab1272ff5d2c",
+  "companion_snapshot_status": "historical; publication currency is not code currency",
+  "evidence_scope": "Read published assumptions and exact code before using a claim. Graphs are visualizations, not check execution."
+}
