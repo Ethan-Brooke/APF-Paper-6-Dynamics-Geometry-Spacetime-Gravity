@@ -1,11 +1,13 @@
 # Reviewers' Guide — APF Paper 6: Dynamics and Geometry as Optimal Admissible Reallocation
 
+> **Edition note.** This guide describes a companion snapshot. For the published argument, use [Paper 6 v3.20](https://admissibilityphysics.com/papers/paper-6/) and the [citation guide](ai_context/CITING.md). For the separate Lean example, see [The Quantum Chain V1.9](https://admissibilityphysics.com/quantum-chain/#proof).
+
 This guide is the physics-first walkthrough for peer reviewers of Dynamics and Geometry as Optimal Admissible Reallocation. It addresses the structural assumptions, anticipated objections, and falsification surfaces of the paper's argument. The intended audience is a peer reviewer with a background in physics or mathematics.
 
-The guide complements three other verification routes:
-- The [executable codebase](apf/) (run `python run_checks.py` for the full 22-theorem verification);
+The companion also includes the following resources.
+- The [executable codebase](apf/) (see the local `run_checks.py` entry point).
 - The [Colab notebook](APF_Reviewer_Walkthrough.ipynb) (zero-install, theorem-by-theorem cells with prose + code);
-- The [interactive derivation DAG](https://ethan-brooke.github.io/Dynamics-Geometry-Spacetime-Gravity/) (hover-for-details, click-for-dependencies, animated verification).
+- The [interactive derivation DAG](https://ethan-brooke.github.io/APF-Paper-6-Dynamics-Geometry-Spacetime-Gravity/) (hover-for-details, click-for-dependencies, animated dependency order).
 
 ---
 
@@ -124,7 +126,7 @@ The full chain from the foundational commitments to this paper's results:
 
 
 
-Each step is a single theorem. The dependencies form a directed acyclic graph (DAG) with no cycles; the [interactive DAG](https://ethan-brooke.github.io/Dynamics-Geometry-Spacetime-Gravity/) shows multiple derivation paths to the same result, which is structural redundancy: many results are over-determined and would survive even if individual derivation steps were weakened.
+Each step is a single theorem. The dependencies form a directed acyclic graph (DAG) with no cycles; the [interactive DAG](https://ethan-brooke.github.io/APF-Paper-6-Dynamics-Geometry-Spacetime-Gravity/) shows multiple derivation paths to the same result, which is structural redundancy: many results are over-determined and would survive even if individual derivation steps were weakened.
 
 ---
 
@@ -221,13 +223,13 @@ This stratification is a deliberate methodological commitment: matrices are deri
 
 ## The complex-field justification
 
-The complex numbers as the unique admissible amplitude field is not a postulate but a derived selection (Paper 1 T2c, with proved exclusions $P_{\rm tom}$ and $P_{\rm cls}$ ruling out $\mathbb{R}$ and $\mathbb{H}$ respectively). This paper does not re-derive the complex-field selection; it inherits from Paper 1 ($T_{2c}$, with proved exclusions $P_{\rm tom}$ and $P_{\rm cls}$). For the original derivation, see Paper 1's [REVIEWERS_GUIDE.md](https://github.com/Ethan-Brooke/The-Enforceability-of-Distinction/blob/main/REVIEWERS_GUIDE.md).
+The complex numbers as the unique admissible amplitude field is not a postulate but a derived selection (Paper 1 T2c, with proved exclusions $P_{\rm tom}$ and $P_{\rm cls}$ ruling out $\mathbb{R}$ and $\mathbb{H}$ respectively). This paper does not re-derive the complex-field selection; it inherits from Paper 1 ($T_{2c}$, with proved exclusions $P_{\rm tom}$ and $P_{\rm cls}$). For the original derivation, see Paper 1's [REVIEWERS_GUIDE.md](https://github.com/Ethan-Brooke/APF-Paper-1-The-Enforceability-of-Distinction/blob/main/REVIEWERS_GUIDE.md).
 
 ---
 
 ## Citation and Zenodo
 
-This repository is the executable mathematical appendix to APF Paper 6. The canonical archival deposit is at [https://doi.org/10.5281/zenodo.18439445](https://doi.org/10.5281/zenodo.18439445) (DOI: 10.5281/zenodo.18439445).
+Use [Paper 6 v3.20](https://doi.org/10.5281/zenodo.22819567) for this published edition. The [concept DOI](https://doi.org/10.5281/zenodo.18439445) follows the work across editions.
 
 ---
 
